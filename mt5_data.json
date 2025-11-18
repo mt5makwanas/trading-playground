@@ -1,0 +1,292 @@
+{
+  "initial_balance": {
+    "FUSION_CAD_356245": 5256.23
+  },
+  "trade_history": {
+    "FUSION_CAD_356245_107145943": {
+      "max_trade_drawdown": 1.9608468292066557,
+      "current_trade_drawdown": 1.6184603793974006
+    },
+    "FUSION_CAD_356245_107241070": {
+      "max_trade_drawdown": 2.0374186579053264,
+      "current_trade_drawdown": 1.6955118021852167
+    },
+    "FUSION_CAD_356245_107255510": {
+      "max_trade_drawdown": 2.0391286987447503,
+      "current_trade_drawdown": 1.6972240560249459
+    },
+    "FUSION_CAD_356245_107278732": {
+      "max_trade_drawdown": 1.8601444242183294,
+      "current_trade_drawdown": 1.5174374028533761
+    },
+    "FUSION_CAD_356245_107310195": {
+      "max_trade_drawdown": 1.7782524684636711,
+      "current_trade_drawdown": 1.4354394689730094
+    },
+    "FUSION_CAD_356245_107322336": {
+      "max_trade_drawdown": 1.8175834077704327,
+      "current_trade_drawdown": 1.4748213072867815
+    },
+    "FUSION_CAD_356245_107347290": {
+      "max_trade_drawdown": 1.7288512886580771,
+      "current_trade_drawdown": 1.3857841076208615
+    },
+    "FUSION_CAD_356245_107376521": {
+      "max_trade_drawdown": 1.6999705989255762,
+      "current_trade_drawdown": 1.3566757923454644
+    },
+    "FUSION_CAD_356245_107376542": {
+      "max_trade_drawdown": 0.6610541908380607,
+      "current_trade_drawdown": 0.3255277227845025
+    },
+    "FUSION_CAD_356245_107417562": {
+      "max_trade_drawdown": 0.47537910068346884,
+      "current_trade_drawdown": 0.13947552156834042
+    },
+    "FUSION_CAD_356245_107417563": {
+      "max_trade_drawdown": 1.6061083572949473,
+      "current_trade_drawdown": 1.2626920815869933
+    },
+    "FUSION_CAD_356245_107505523": {
+      "max_trade_drawdown": 2.58673379023589,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107516754": {
+      "max_trade_drawdown": 0.33243471620828974,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107546329": {
+      "max_trade_drawdown": 0.8797210096150013,
+      "current_trade_drawdown": 0.5338426971422483
+    },
+    "FUSION_CAD_356245_107585211": {
+      "max_trade_drawdown": 0.9650017699267418,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107629794": {
+      "max_trade_drawdown": 0.23222103741252384,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107631984": {
+      "max_trade_drawdown": 1.3734869682668445,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107647242": {
+      "max_trade_drawdown": 0.8268997481305587,
+      "current_trade_drawdown": 0.4807628281106421
+    },
+    "FUSION_CAD_356245_107659878": {
+      "max_trade_drawdown": 0.8542604015613491,
+      "current_trade_drawdown": 0.5081588895463098
+    },
+    "FUSION_CAD_356245_107659882": {
+      "max_trade_drawdown": 0.4825008849633709,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107694585": {
+      "max_trade_drawdown": 0.1272586875623544,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107727911": {
+      "max_trade_drawdown": 0.0,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107815971": {
+      "max_trade_drawdown": 2.392157129817034,
+      "current_trade_drawdown": 1.1310387863544786
+    },
+    "FUSION_CAD_356245_107826467": {
+      "max_trade_drawdown": 0.7263873476799461,
+      "current_trade_drawdown": 0.37973985156661716
+    },
+    "FUSION_CAD_356245_107901048": {
+      "max_trade_drawdown": 3.999595518875978,
+      "current_trade_drawdown": 2.6444809302484864
+    },
+    "FUSION_CAD_356245_107923366": {
+      "max_trade_drawdown": 0.19969476913722817,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107923371": {
+      "max_trade_drawdown": 4.075597333961507,
+      "current_trade_drawdown": 2.720581100903119
+    },
+    "FUSION_CAD_356245_107974131": {
+      "max_trade_drawdown": 0.5056856340000342,
+      "current_trade_drawdown": 0.053270119458242886
+    },
+    "FUSION_CAD_356245_107986386": {
+      "max_trade_drawdown": 0.018834792237021593,
+      "current_trade_drawdown": 0.0
+    },
+    "FUSION_CAD_356245_107990208": {
+      "max_trade_drawdown": 0.7705142278781562,
+      "current_trade_drawdown": 0.05707512799097452
+    }
+  },
+  "instrument_history": {
+    "FUSION_CAD_356245_EURUSD_BUY": {
+      "max_instrument_drawdown": 3.1485917000324557,
+      "current_instrument_drawdown": 1.1843089058127214,
+      "all_time_max_drawdown": 3.1485917000324557,
+      "all_time_max_drawdown_date": "2025-11-18T07:41:41.854467+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 1.8,
+      "all_time_max_drawdown_pnl": -123.78999999999999,
+      "session_max_drawdown": 3.1485917000324557,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.666129+05:30",
+      "position_type": "BUY"
+    },
+    "FUSION_CAD_356245_EURUSD_TOTAL": {
+      "max_instrument_drawdown": 3.1485917000324557,
+      "current_instrument_drawdown": 1.1843089058127214,
+      "all_time_max_drawdown": 3.1485917000324557,
+      "all_time_max_drawdown_date": "2025-11-18T07:41:41.861203+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 1.8,
+      "all_time_max_drawdown_pnl": -123.78999999999999,
+      "session_max_drawdown": 3.1485917000324557,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    },
+    "FUSION_CAD_356245_USDCAD_SELL": {
+      "max_instrument_drawdown": 3.960220758502734,
+      "current_instrument_drawdown": 0.0,
+      "all_time_max_drawdown": 3.960220758502734,
+      "all_time_max_drawdown_date": "2025-11-18T09:49:18.571189+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 0.8,
+      "all_time_max_drawdown_pnl": -155.7,
+      "session_max_drawdown": 0.0,
+      "session_reset_time": "2025-11-18T20:53:53.443564+05:30",
+      "session_start_time": null,
+      "position_type": "SELL"
+    },
+    "FUSION_CAD_356245_USDCAD_TOTAL": {
+      "max_instrument_drawdown": 8.075192852837487,
+      "current_instrument_drawdown": 5.42213715914258,
+      "all_time_max_drawdown": 8.075192852837487,
+      "all_time_max_drawdown_date": "2025-11-18T23:42:37.038690+05:30",
+      "all_time_max_drawdown_balance": 5259.63,
+      "all_time_max_drawdown_lots": 1.0,
+      "all_time_max_drawdown_pnl": -425.0,
+      "session_max_drawdown": 8.075192852837487,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    },
+    "FUSION_CAD_356245_USDJPY_SELL": {
+      "max_instrument_drawdown": 19.815573238174622,
+      "current_instrument_drawdown": 15.274636003371239,
+      "all_time_max_drawdown": 19.815573238174622,
+      "all_time_max_drawdown_date": "2025-11-18T23:37:04.636001+05:30",
+      "all_time_max_drawdown_balance": 5259.63,
+      "all_time_max_drawdown_lots": 1.3,
+      "all_time_max_drawdown_pnl": -1042.8999999999999,
+      "session_max_drawdown": 19.815573238174622,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "SELL"
+    },
+    "FUSION_CAD_356245_USDJPY_TOTAL": {
+      "max_instrument_drawdown": 19.815573238174622,
+      "current_instrument_drawdown": 15.274636003371239,
+      "all_time_max_drawdown": 19.815573238174622,
+      "all_time_max_drawdown_date": "2025-11-18T23:37:04.636001+05:30",
+      "all_time_max_drawdown_balance": 5259.63,
+      "all_time_max_drawdown_lots": 1.3,
+      "all_time_max_drawdown_pnl": -1042.8999999999999,
+      "session_max_drawdown": 19.815573238174622,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    },
+    "FUSION_CAD_356245_EURUSD_SELL": {
+      "max_instrument_drawdown": 0.19969476913722817,
+      "current_instrument_drawdown": 0.0,
+      "all_time_max_drawdown": 0.19969476913722817,
+      "all_time_max_drawdown_date": "2025-11-18T21:31:34.156661+05:30",
+      "all_time_max_drawdown_balance": 5259.63,
+      "all_time_max_drawdown_lots": 0.5,
+      "all_time_max_drawdown_pnl": -10.51,
+      "session_max_drawdown": 0.0,
+      "session_reset_time": "2025-11-19T00:00:36.875987+05:30",
+      "session_start_time": null,
+      "position_type": "SELL"
+    },
+    "FUSION_CAD_356245_USDJPY_BUY": {
+      "max_instrument_drawdown": 0.0,
+      "current_instrument_drawdown": 0.0,
+      "all_time_max_drawdown": 0.0,
+      "all_time_max_drawdown_date": null,
+      "all_time_max_drawdown_balance": null,
+      "all_time_max_drawdown_lots": null,
+      "all_time_max_drawdown_pnl": null,
+      "session_max_drawdown": 0.0,
+      "session_reset_time": "2025-11-18T07:39:37.040240+05:30",
+      "session_start_time": null,
+      "position_type": "BUY"
+    },
+    "FUSION_CAD_356245_USDCAD_BUY": {
+      "max_instrument_drawdown": 8.075192852837487,
+      "current_instrument_drawdown": 5.42213715914258,
+      "all_time_max_drawdown": 8.075192852837487,
+      "all_time_max_drawdown_date": "2025-11-18T23:42:37.038690+05:30",
+      "all_time_max_drawdown_balance": 5259.63,
+      "all_time_max_drawdown_lots": 1.0,
+      "all_time_max_drawdown_pnl": -425.0,
+      "session_max_drawdown": 8.075192852837487,
+      "session_reset_time": "2025-11-18T07:39:37.658577+05:30",
+      "session_start_time": "2025-11-18T20:53:53.440233+05:30",
+      "position_type": "BUY"
+    },
+    "FUSION_CAD_356245_EURUSD_TOTAL_TOTAL": {
+      "max_instrument_drawdown": 3.1485917000324557,
+      "current_instrument_drawdown": 0.0,
+      "all_time_max_drawdown": 3.1485917000324557,
+      "all_time_max_drawdown_date": "2025-11-18T07:41:41.861203+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 1.8,
+      "all_time_max_drawdown_pnl": -123.78999999999999,
+      "session_max_drawdown": 3.1485917000324557,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    },
+    "FUSION_CAD_356245_USDCAD_TOTAL_TOTAL": {
+      "max_instrument_drawdown": 3.960220758502734,
+      "current_instrument_drawdown": 1.972509657216493,
+      "all_time_max_drawdown": 3.960220758502734,
+      "all_time_max_drawdown_date": "2025-11-18T09:49:18.571189+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 0.8,
+      "all_time_max_drawdown_pnl": -155.7,
+      "session_max_drawdown": 3.960220758502734,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    },
+    "FUSION_CAD_356245_USDJPY_TOTAL_TOTAL": {
+      "max_instrument_drawdown": 13.172248724556171,
+      "current_instrument_drawdown": 7.858987509100757,
+      "all_time_max_drawdown": 13.172248724556171,
+      "all_time_max_drawdown_date": "2025-11-18T07:41:41.869257+05:30",
+      "all_time_max_drawdown_balance": 4545.92,
+      "all_time_max_drawdown_lots": 1.2,
+      "all_time_max_drawdown_pnl": -517.88,
+      "session_max_drawdown": 13.172248724556171,
+      "session_reset_time": null,
+      "session_start_time": "2025-11-18T07:39:34.668146+05:30",
+      "position_type": "TOTAL"
+    }
+  },
+  "account_drawdown_history": {
+    "FUSION_CAD_356245": {
+      "max_account_drawdown": 28.798607772208758,
+      "current_account_drawdown": 22.529075021450726,
+      "lowest_equity": 3743.95
+    }
+  }
+}
